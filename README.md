@@ -8,6 +8,13 @@ Construido con React + Vite.
 
 Los servicios en `src/data/site.js` son ejemplos editables. Reemplazar por servicios reales antes de publicar como proyecto no demo.
 
+## Textos
+
+- Todos los textos visibles son **ejemplos**, no datos reales. Están marcados como tales en la página.
+- Están escritos en tono natural y breve, sin lenguaje de marketing ni relleno. No inventan hechos, precios, plazos, materiales ni números.
+- Cualquier texto **sujeto a la realidad** hay que verificarlo contra el proyecto real antes de publicar; si no se puede confirmar, **quitarlo** en vez de inventarlo.
+- Si al editar un texto suena genérico o "de IA" (frases hechas, adjetivos vacíos, repeticiones), reescribirlo con palabras sencillas.
+
 ## Contacto WhatsApp
 
 `src/components/WhatsAppContact.jsx`

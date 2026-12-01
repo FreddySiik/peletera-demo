@@ -16,12 +16,12 @@ export function WhatsAppContact({ configuredNumber = '', message }) {
 
   return (
     <div className="whatsapp-box">
-      <label htmlFor="whatsapp-number">Número destino o número de prueba</label>
+      <label htmlFor="whatsapp-number">Número de WhatsApp (destino o prueba)</label>
       <input
         id="whatsapp-number"
         type="tel"
         inputMode="tel"
-        placeholder="Ej. 5215512345678"
+        placeholder="Código de país + número"
         value={testNumber}
         onChange={(event) => setTestNumber(event.target.value)}
       />
@@ -42,9 +42,8 @@ export function WhatsAppContact({ configuredNumber = '', message }) {
       )}
 
       <p className="notice">
-        <strong>Demo honesta:</strong> <code>wa.me</code> no envía el mensaje por ti. Abre WhatsApp con el mensaje
-        prellenado; debes pulsar Enviar. No garantiza entrega, lectura ni respuesta. Si pruebas con tu propio número,
-        te envías el mensaje a ti.
+        <code>wa.me</code> no envía el mensaje por ti: abre WhatsApp con el texto ya puesto y tú pulsas Enviar. No hay
+        garantía de entrega, lectura ni respuesta. Si pruebas con tu propio número, el mensaje te llega a ti.
       </p>
     </div>
   )

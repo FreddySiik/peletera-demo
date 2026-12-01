@@ -27,21 +27,24 @@ export default function App() {
               Ver servicios
             </a>
           </div>
-          <p className="notice">Proyecto demo. Sin número real, sin cliente real, sin fotos reales.</p>
+          <p className="notice">
+            Proyecto demo. Todos los textos son ejemplos; no hay datos reales ni número configurado.
+          </p>
         </section>
 
         <section id="servicios" className="section">
           <div className="container">
             <p className="eyebrow">Servicios</p>
-            <h2>Ejemplos editables</h2>
+            <h2>Ejemplos de servicios</h2>
             <p className="section-note">
-              Los servicios de abajo son ejemplos. Reemplázalos por los servicios reales de la peletera.
+              Los textos de abajo son ejemplos, no servicios confirmados. Reemplázalos por lo que la peletera
+              ofrece de verdad; lo que no se pueda confirmar, quítalo.
             </p>
 
             <div className="services-grid">
               {site.services.map((service) => (
                 <article className="service-card" key={service.title}>
-                  <span className="badge">Demo</span>
+                  <span className="badge">Ejemplo</span>
                   <h3>{service.title}</h3>
                   <p>{service.description}</p>
                 </article>
@@ -55,7 +58,8 @@ export default function App() {
             <p className="eyebrow">Contacto</p>
             <h2>WhatsApp</h2>
             <p>
-              Abre WhatsApp con un mensaje prellenado. No se envía automáticamente; debes pulsar <strong>Enviar</strong>.
+              Se abre WhatsApp con un mensaje ya escrito. No se envía nada automáticamente; tú pulsas{' '}
+              <strong>Enviar</strong>.
             </p>
             <WhatsAppContact
               configuredNumber={site.whatsappNumber}
@@ -66,7 +70,7 @@ export default function App() {
       </main>
 
       <footer className="site-footer">
-        <p>{site.name} · Proyecto demo sin datos reales.</p>
+        <p>{site.name} · Proyecto demo; textos de ejemplo, sin datos reales.</p>
       </footer>
     </>
   )
